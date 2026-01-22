@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Praveen Angadi | Wireless & AI Executive</title>
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0a0a0a;
+            --card: #141414;
+            --accent: #3b82f6;
+            --gold: #c4a77d;
+            --text: #ffffff;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { 
+            font-family: 'Inter', sans-serif; 
+            background-color: var(--bg); 
+            color: var(--text); 
+            line-height: 1.6;
+        }
+
+        /* Luxury Header */
+        header {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            padding: 0 10%;
+            background: radial-gradient(circle at 70% 30%, #1e293b 0%, #0a0a0a 70%);
+        }
+
+        .hero-content { flex: 1; z-index: 2; }
+        .hero-image { flex: 1; display: flex; justify-content: center; position: relative; }
+        
+        /* THE PHOTO: High-end border effect */
+        .photo-container {
+            width: 400px;
+            height: 500px;
+            border: 1px solid var(--gold);
+            padding: 15px;
+            position: relative;
+        }
+        .photo-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: sepia(20%) contrast(110%);
+        }
+
+        .hero-label { font-family: 'Syncopate', sans-serif; font-size: 0.8rem; color: var(--gold); letter-spacing: 5px; margin-bottom: 1rem; display: block; }
+        h1 { font-family: 'Syncopate', sans-serif; font-size: 4rem; line-height: 1.1; margin-bottom: 2rem; }
+        .hero-desc { font-size: 1.2rem; color: #a1a1aa; max-width: 500px; margin-bottom: 3rem; }
+
+        /* Modern Grid */
+        .section { padding: 8rem 10%; }
+        .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; }
+        
+        .impact-card {
+            background: var(--card);
+            padding: 3rem;
+            border-bottom: 4px solid var(--gold);
+        }
+        .impact-card h3 { font-size: 3rem; margin-bottom: 1rem; font-family: 'Syncopate'; }
+
+        /* Experience Rows */
+        .exp-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 4rem 0;
+            border-bottom: 1px solid #222;
+        }
+        .exp-brand { font-family: 'Syncopate'; font-size: 1.5rem; flex: 1; }
+        .exp-body { flex: 2; }
+
+        /* CONTACT FIX: Clean Social Bar */
+        .contact-footer {
+            background: #111;
+            padding: 6rem 10%;
+            text-align: center;
+        }
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+        .contact-links a {
+            color: var(--gold);
+            text-decoration: none;
+            font-weight: 600;
+            border: 1px solid var(--gold);
+            padding: 1rem 2rem;
+            transition: 0.3s;
+        }
+        .contact-links a:hover {
+            background: var(--gold);
+            color: black;
+        }
+
+        @media (max-width: 1024px) {
+            header { flex-direction: column; text-align: center; padding-top: 5rem; }
+            .grid { grid-template-columns: 1fr; }
+            .photo-container { width: 300px; height: 380px; margin-top: 3rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="hero-content">
+        <span class="hero-label">WIRELESS EXECUTIVE</span>
+        <h1>PRAVEEN<br>ANGADI</h1>
+        <p class="hero-desc">Directing the commercial readiness of 5G ecosystems through AI-driven intelligence and 22 years of technical mastery.</p>
+        <div style="color: var(--gold); font-size: 0.9rem; letter-spacing: 2px;">AUSTIN, TX • GLOBAL OPERATIONS</div>
+    </div>
+    <div class="hero-image">
+        <div class="photo-container">
+            <img src="your-photo.jpg" alt="Praveen Angadi">
+        </div>
+    </div>
+</header>
+
+<section class="section">
+    <div class="grid">
+        <div class="impact-card">
+            <h3>30%</h3>
+            <p style="color: #888;">FASTER GTM READINESS</p>
+        </div>
+        <div class="impact-card">
+            <h3>100+</h3>
+            <p style="color: #888;">5G DEVICES CERTIFIED</p>
+        </div>
+        <div class="impact-card">
+            <h3>22Y</h3>
+            <p style="color: #888;">INDUSTRY LEADERSHIP</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" style="background: #000;">
+    <span class="hero-label">TENURE</span>
+    
+    <div class="exp-row">
+        <div class="exp-brand">WIPRO</div>
+        <div class="exp-body">
+            <h4 style="color: var(--gold); margin-bottom: 1rem;">DIRECTOR & ACCOUNT EXECUTIVE</h4>
+            <p>Orchestrating the 5G Lab & Def-i Innovation Center. Leading cross-functional teams to automate 5G certification, achieving a 25% reduction in cycle times through AI/ML log analysis.</p>
+        </div>
+    </div>
+
+    <div class="exp-row">
+        <div class="exp-brand">T-MOBILE</div>
+        <div class="exp-body">
+            <h4 style="color: var(--gold); margin-bottom: 1rem;">SUBJECT MATTER EXPERT</h4>
+            <p>Engineering lead for 5G NR and LTE validation. Specialized in deep-protocol root cause analysis for the Sprint/T-Mobile merger, ensuring 98% compliance for flagship launches.</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact-footer">
+    <h2 style="font-family: 'Syncopate'; font-size: 2.5rem;">STRATEGIC INQUIRIES</h2>
+    <p style="color: #888; margin-top: 1rem;">Connect for consulting, leadership roles, or industry collaboration.</p>
+    
+    <div class="contact-links">
+        <a href="mailto:sapraveen19@gmail.com">SEND EMAIL</a>
+        
+        <a href="https://www.linkedin.com/in/praveenkumar-angadi" target="_blank">LINKEDIN</a>
+        
+        <a href="tel:+19139408029">CALL DIRECT</a>
+    </div>
+</section>
+
+</body>
+</html>
